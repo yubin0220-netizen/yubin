@@ -1,0 +1,6 @@
+{
+  "name": "PawForward - 사지 말고 입양하세요",
+  "description": "사지 말고 따뜻한 가족이 되어주세요. PawForward는 안락사 위기 유기동물에게 두 번째 기회를 제공하고 신뢰할 수 있는 입양 매칭과 절차를 지원하는 캠페인 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
