@@ -4,19 +4,19 @@ import { Tilt3DCard } from './Tilt3DCard';
 
 const HERO_PHOTOS = [
   {
-    src: '/src/assets/images/hero_adopt_dog_1794211269645.jpg',
+    src: new URL('../assets/images/hero_adopt_dog_1794211269645.jpg', import.meta.url).href,
     alt: '구조된 믹스견과 고양이가 따뜻한 가정에서 평화롭게 휴식하는 모습',
   },
   {
-    src: '/src/assets/images/hero_adopt_family_walk_1796024039798.jpg',
+    src: new URL('../assets/images/hero_adopt_family_walk_1796024039798.jpg', import.meta.url).href,
     alt: '가을 공원 산책길에서 입양된 구조견과 보호자가 환하게 웃으며 포옹하는 모습',
   },
   {
-    src: '/src/assets/images/hero_adopt_cat_window_1796024039574.jpg',
+    src: new URL('../assets/images/hero_adopt_cat_window_1796024039574.jpg', import.meta.url).href,
     alt: '따뜻한 햇살이 드는 거실 창가에서 보호자의 손길을 받으며 쉬고 있는 구조묘',
   },
   {
-    src: '/src/assets/images/hero_adopt_cuddle_1796024040485.jpg',
+    src: new URL('../assets/images/hero_adopt_cuddle_1796024040485.jpg', import.meta.url).href,
     alt: '포근한 니트 담요에 감싸여 보호자를 사랑스럽게 바라보는 작은 구조견',
   },
 ];
